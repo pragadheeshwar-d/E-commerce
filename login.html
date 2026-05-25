@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Aura Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <style>
+        .auth-container {
+            max-width: 400px;
+            margin: 4rem auto;
+            background: var(--surface-color);
+            backdrop-filter: var(--glass-blur);
+            padding: 2.5rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-lg);
+        }
+        .error-msg {
+            color: var(--secondary-color);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            display: none;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Aura</a>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="cart.html" class="nav-link">
+                Cart
+                <span id="cart-count" class="badge hidden">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="auth-container animate-fade-in">
+            <h2 class="text-center mb-4">Welcome Back</h2>
+            <p class="text-center" style="color: var(--text-secondary); margin-bottom: 2rem;">Sign in to continue to Aura</p>
+            
+            <div id="error-msg" class="error-msg">Invalid email or password.</div>
+
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" id="email" class="form-control" required placeholder="user@test.com">
+                </div>
+                <div class="form-group">
+                    <label for="password" class="form-label">Password</label>
+                    <input type="password" id="password" class="form-control" required placeholder="password">
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Sign In</button>
+            </form>
+            
+            <div class="text-center mt-4" style="font-size: 0.85rem; color: var(--text-secondary);">
+                <p>Demo Accounts:</p>
+                <p>User: user@test.com / password</p>
+                <p>Admin: admin@test.com / password</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="scripts/api.js"></script>
+    <script src="scripts/app.js"></script>
+    <script src="scripts/login.js"></script>
+</body>
+</html>

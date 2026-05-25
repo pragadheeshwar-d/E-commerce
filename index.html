@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Store | Premium E-Commerce</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Aura</a>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="cart.html" class="nav-link" style="position: relative;">
+                Cart
+                <span id="cart-count" class="badge hidden">0</span>
+            </a>
+            <!-- Auth links will be dynamically rendered here -->
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="hero text-center animate-fade-in mb-4">
+            <h1 style="font-size: 3rem; margin-bottom: 1rem;">Welcome to <span style="background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Aura</span></h1>
+            <p style="color: var(--text-secondary); font-size: 1.2rem; max-width: 600px; margin: 0 auto;">Discover premium products curated just for you. Experience seamless shopping with stunning aesthetics.</p>
+        </div>
+
+        <div id="product-container" class="product-grid">
+            <!-- Products will be injected here by JS -->
+            <div style="grid-column: 1 / -1; text-align: center; padding: 3rem; color: var(--text-secondary);">Loading products...</div>
+        </div>
+    </main>
+
+    <script src="scripts/api.js"></script>
+    <script src="scripts/app.js"></script>
+    <script src="scripts/index.js"></script>
+</body>
+</html>
